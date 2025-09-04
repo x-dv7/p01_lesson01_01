@@ -1,0 +1,12 @@
+[project]
+name = "lesson01-01"
+version = "0.1.0"
+description = "проект для урока 1.1"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "ruff>=0.12.11",
+]
